@@ -47,7 +47,7 @@
 
     # Use the RHEL9 PQC variant of ubi-minimal, which ships with the system-wide
     # crypto policy set to DEFAULT:PQ (CONNLINK-1566).
-    FROM registry.redhat.io/ubi9/ubi-minimal-pqc:latest
+    FROM registry.redhat.io/ubi9/ubi-minimal-pqc:latest@sha256:96833aa91862c13fe3a2df8c09c6321d5e71619bff1179ee1d71251174188c4a
     # Labels consumed by Red Hat build service
     # Please keep the version label first as it is looked up by the Makefile - also, it is meant to be the image tag.
     LABEL version="2.7.0" \
