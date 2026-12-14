@@ -29,6 +29,15 @@ spec:
     value: '[{"type": "rpm", "path": "."}, {"type": "cargo", "path": "./limitador"}]'
   pipelineRef:
     name: build-pipeline
+  taskRunSpecs:
+  - pipelineTaskName: build-images
+    stepSpecs:
+    - name: build
+      computeResources:
+        requests:
+          memory: 16Gi
+        limits:
+          memory: 16Gi
   taskRunTemplate:	
     serviceAccountName: build-pipeline-rhcl-1-4-limitador	
   workspaces:	
