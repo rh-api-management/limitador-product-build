@@ -38,7 +38,7 @@
     # Run Stage
     # ------------------------------------------------------------------------------
 
-    FROM registry.redhat.io/ubi9/ubi-minimal@sha256:1d62b1883cb801db5602de69e125bc565651709dd454556f13a722b731445820
+    FROM registry.redhat.io/ubi9/ubi-minimal@sha256:47b58c9be571650bbf7007cd1a8249889cf72c0bfc2b01e62256284911d9d986
     # Labels consumed by Red Hat build service
     # Please keep the version label first as it is looked up by the Makefile - also, it is meant to be the image tag.
     LABEL version="2.4.3" \
